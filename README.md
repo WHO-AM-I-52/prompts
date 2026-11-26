@@ -28,7 +28,7 @@
 
 ## 📋 Доступные промты
 
-### 1. KITEZH MAIN 2.23
+### 1. KITEZH MAIN 2.24
 
 **Файл:** [KITEZH.md](KITEZH.md)  
 **Платформа:** Perplexity Space с GitHub MCP  
@@ -135,4 +135,4 @@
 
 ---
 
-*Репозиторий: WHO-AM-I-52/prompts | Версия README: 1.5 | Дата: 25 августа 2026*
+*Репозиторий: WHO-AM-I-52/prompts | Версия README: 1.6 | Дата: 26 ноября 2026*
